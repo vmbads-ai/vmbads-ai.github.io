@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Logo CAI: vòng mở C ôm lõi A, điểm vàng là điểm kiểm chứng">
-  <rect width="1024" height="1024" rx="228" fill="#06231c"/>
-  <path d="M741 306 A308 308 0 1 0 741 718" fill="none" stroke="#2ee6a8" stroke-width="118" stroke-linecap="round"/>
-  <path d="M432 664 L512 382 L592 664" fill="none" stroke="#f4fff9" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M466 578 H558" stroke="#f4fff9" stroke-width="46" stroke-linecap="round"/>
-  <circle cx="822" cy="512" r="50" fill="#ffc24b"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="40 40 944 944" role="img" aria-label="Logo CAI: chu C bao chu A, o cam la diem viec"><rect x="40" y="40" width="944" height="944" rx="210" fill="#0b1220"/><path d="M753 244 A360 360 0 1 0 753 780" fill="none" stroke="#ebf2ff" stroke-width="150"/><path fill-rule="evenodd" fill="#00c5ff" d="M512 330 L694 720 H606 L578 648 H446 L418 720 H330 Z M512 500 L548 588 H476 Z"/><rect x="640" y="350" width="92" height="92" fill="#ff7200"/></svg>
