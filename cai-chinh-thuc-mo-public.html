@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAI chính thức mở public — trợ lý AI trên máy Linux cho người không chuyên</title>
+<meta name="description" content="Hôm nay CAI chính thức mở public: trợ lý AI chạy trên một máy Linux, bắt đầu không cần key hay thẻ, hết lượt miễn phí thì dừng an toàn chứ không tự trừ tiền.">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#1a1a1a}
+blockquote{border-left:4px solid #f0a500;background:#fff8e6;margin:1rem 0;padding:.75rem 1rem}
+.meta{color:#555}
+code{background:#f2f2f2;padding:.1rem .3rem;border-radius:4px}
+pre{background:#f2f2f2;padding:1rem;overflow-x:auto;border-radius:6px}
+</style>
+</head>
+<body>
+<h1>CAI chính thức mở public</h1>
+<p class="meta">Đăng ngày 27/12/2026 · CAI Blog</p>
+
+<p>Hôm nay CAI chính thức mở public. Bạn xem được code ở <a href="https://github.com/vmbads-ai/CAI">github.com/vmbads-ai/CAI</a>, còn danh mục dịch vụ AI miễn phí mà CAI tự cập nhật thì ở <a href="https://github.com/vmbads-ai/cai-catalog">github.com/vmbads-ai/cai-catalog</a>.</p>
+
+<p>Nói trước cho rõ: tôi không phải dân lập trình chuyên nghiệp. CAI bắt đầu từ một câu hỏi rất đời thường: người không chuyên như mình muốn nhờ AI làm việc thật trên máy của mình thì làm sao cho đỡ sợ? Sợ nhất không phải AI làm sai một câu. Sợ nhất là nó sửa lung tung vào file của mình, hết lượt miễn phí rồi âm thầm chuyển sang tính tiền, hoặc nói “xong rồi” trong khi chẳng ai kiểm chứng là xong thật.</p>
+
+<h2>CAI là gì?</h2>
+
+<p>CAI là trợ lý AI chạy trên một máy Linux, dành cho người không chuyên. Nếu các agent AI thường gặp là “người làm việc” — một model giỏi đọc yêu cầu rồi bắt tay làm — thì CAI giống “người quản lý ca” đứng phía trên: tiếp nhận việc, kiểm tra việc này có được phép làm không, chọn model hoặc dịch vụ miễn phí hợp lệ, giao việc, rồi có một phía kiểm chứng độc lập xem kết quả có thật sự đạt không. Việc đã làm tới đâu đều có dấu vết, và những việc quay lui được thì có điểm khôi phục để quay lại.</p>
+
+<p>Nghe hơi nghiêm túc, nhưng lý do thì đơn giản: giao việc cho AI cũng giống giao chìa khóa nhà cho người giúp việc. Người đó giỏi là một chuyện, nhà mình cần biết hôm nay họ vào phòng nào, làm gì, xong chưa, và lỡ tay làm hỏng thì sửa lại thế nào. CAI lo phần “quản lý ca” đó, còn model AI lo phần “làm việc”.</p>
+
+<h2>CAI làm được gì?</h2>
+
+<ul>
+<li><strong>Trò chuyện</strong> bình thường, hỏi đáp, nhờ giải thích — phần này không sửa file của bạn.</li>
+<li><strong>Nhiệm vụ</strong> có tác động lên máy, ví dụ sắp xếp lại một thư mục lộn xộn, soạn và sửa tài liệu, kiểm tra một dự án code, tìm thông tin rồi tổng hợp lại. Nhiệm vụ có thanh tiến trình, việc quan trọng sẽ xin quyền trước, sao lưu trước khi sửa, và có điểm khôi phục.</li>
+<li><strong>Bắt đầu không cần key, không cần thẻ.</strong> CAI dùng các lượt miễn phí hợp lệ; hết lượt thì dừng an toàn và báo rõ, chứ không tự chuyển sang gói trả tiền. Đây là nguyên tắc cứng từ ngày đầu: không ai bị trừ tiền vì CAI tự ý.</li>
+<li>Danh mục dịch vụ miễn phí được ký và tự cập nhật, nên một dịch vụ hết hạn hay đổi điều khoản thì CAI tự loại ra, thay vì cứ dùng tiếp rồi một ngày đẹp trời hóa đơn tới.</li>
+<li>Phần cho người dùng tự gắn API trả phí của chính họ vào mục Nâng cao — tắt mặc định, có trần chi phí — đang được làm, sắp có. Ai thích miễn phí thì cứ miễn phí; ai đã có sẵn API trả phí và muốn dùng model mạnh hơn thì tự chọn, tự chịu chi phí của mình.</li>
+</ul>
+
+<h2>Chưa làm được gì, nói thẳng</h2>
+
+<p>CAI đang ở giai đoạn beta kín, chưa phải bản ổn định cho mọi người. Bản hiện tại chỉ chạy trên một máy Linux; Windows và macOS để bản sau. Giao diện desktop, micro và giọng nói thật, model miễn phí trên máy của người lạ, dùng hằng ngày dài hạn — những phần này chưa đủ bằng chứng kiểm chứng, nên tôi không hứa là đã ngon.</p>
+
+<p>Một điều nữa cần nói rõ: CAI không làm model AI thông minh hơn model nền. Model yếu thì kết quả vẫn yếu. CAI chỉ tổ chức việc, kiểm tra kết quả và giảm rủi ro. Và những việc tiền bạc, pháp lý, bí mật thì CAI không quyết thay bạn — nó phải dừng lại và hỏi chủ máy.</p>
+
+<h2>Vậy CAI có ý nghĩa gì?</h2>
+
+<p>Ý nghĩa nằm ở chỗ này: người không chuyên cũng giao được việc thật cho AI trên máy của mình, mà không cần biết key là gì, không sợ bị tự trừ tiền, biết việc đang làm tới đâu, sai thì quay lui được, và không bị khóa chặt vào một nhà cung cấp duy nhất. Agent thường trả lời câu hỏi “ai làm việc này”. CAI trả lời câu hỏi “làm việc này sao cho an toàn, miễn phí, kiểm chứng được, và người thường dùng được”.</p>
+
+<p>Bài học tôi rút ra sau mấy tuần trầy trật: phần khó nhất không phải là tìm model giỏi nhất. Phần khó là xây cái khung để một model bình thường cũng làm việc có kỷ luật — có cổng kiểm quyền, có kiểm chứng, có đường quay lui. Model rồi sẽ ngày càng giỏi và rẻ; cái khung tin cậy đó mới là phần ở lại lâu.</p>
+
+<h2>Thử CAI</h2>
+
+<p>Nếu bạn dùng Linux và tò mò, bắt đầu chỉ có ba bước (cần Node 18 trở lên và npm):</p>
+
+<pre>git clone https://github.com/vmbads-ai/CAI.git
+cd CAI
+npm run cai:start</pre>
+
+<p>Rồi mở <code>http://127.0.0.1:49380/bat-dau</code> trên trình duyệt.</p>
+
+<p>Gặp lỗi thì cứ báo ở mục Issues của repo — nhớ che key, mật khẩu và thông tin riêng tư trước khi gửi, đừng dán nguyên văn những thứ đó lên nơi công khai.</p>
+
+<p>CAI dùng giấy phép PolyForm Noncommercial: dùng phi thương mại thì miễn phí, muốn kinh doanh thì xin phép trước. Nói gọn: cứ dùng, cứ học, cứ sửa cho nhu cầu của mình; đừng bán lại khi chưa hỏi.</p>
+
+<p>Cảm ơn bạn đã đọc tới đây. CAI còn nhiều chỗ chưa xong, nhưng hôm nay nó đã bước ra khỏi máy của tôi để mọi người cùng xem, cùng thử và cùng chỉ ra chỗ sai. Với một dự án bắt đầu từ câu hỏi của người không chuyên, thế là một ngày đáng nhớ.</p>
+
+<p><a href="/">← Về trang chủ CAI Blog</a></p>
+</body>
+</html>
