@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:image" content="https://vmbads-ai.github.io/banner.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kỳ 2 — Đập đi xây lại lung tung beng — Nhật ký vibe code kỳ 1 | CAI Blog</title>
+<meta name="description" content="Kỳ 2 nhật ký vibe code của một thằng không hiểu code: không biết lập trình mà sai AI xây trợ lý CAI, và chuyện đập đi xây lại giao diện.">
+<style>
+:root{color-scheme:light dark}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#1a1a1a;background:#fff;overflow-wrap:break-word}
+a{color:#0b5cad} .meta{color:#555}
+blockquote{border-left:4px solid #f0a500;background:#fff8e6;margin:1rem 0;padding:.75rem 1rem}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){body{color:#e8e8e8;background:#16181d}a{color:#7db8f0}.meta{color:#aaa}blockquote{background:#2a2415}}
+</style>
+</head>
+<body>
+<p><img src="/banner.png" alt="CAI — Trợ lý thân thiện" style="width:100%;border-radius:12px"></p>
+<h1>Kỳ 2 — Đập đi xây lại lung tung beng</h1>
+<p class="meta">Nhật ký vibe code của một thằng không hiểu code · Kỳ 2 · Đăng 28/12/2026</p>
+<p>Nói thẳng luôn cho đỡ mất thời gian: hành trình làm CAI của tôi là đập đi xây lại lung tung beng.</p>
+<p>Dùng Muse thật tiện lợi. Tôi không biết code, tôi chỉ nói: “Làm cho tôi cái này”, “Sửa chỗ kia đi”, “Sao nó rối thế?” — rồi AI tự viết, tự kiểm tra, tự sửa. Cái cảm giác ra lệnh một câu mà có đứa bắt tay làm ngay, với một thằng không hiểu code như tôi, nó sướng lắm.</p>
+<p>Nhưng Muse cũng ngu quá. Nhất là thiết kế giao diện kém.</p>
+<h2>“Giao diện kỳ quái quá”</h2>
+<p>Có hôm tôi mở CAI lên và nói đúng một câu: “Giao diện kỳ quái quá.”</p>
+<p>Chữ thì nhiều, mà toàn chữ không thông dụng, đọc không hiểu gì. Chữ bị cắt cụt. Có nút bấm vào thì ra trang trống. Có nút bấm mãi chẳng thấy gì xảy ra. Tôi ngồi nhìn màn hình của chính sản phẩm mình đang làm mà không biết phải bấm vào đâu trước — thế thì người lạ vào dùng sẽ bỏ chạy trong mười giây.</p>
+<p>Tôi hỏi một câu rất ngô nghê: “Ủa, AI viết được cả chương trình, sao không làm nổi cái màn hình cho dễ nhìn?”</p>
+<p>Sau này tôi mới hiểu: viết code chạy được và thiết kế cho người ta dùng được là hai nghề khác nhau. AI giỏi nghề thứ nhất. Nghề thứ hai nó làm như một đứa học thuộc sách: nút nào cũng cho vào, chữ nào cũng viết ra, thông tin nào cũng bày hết lên mặt bàn, vì nó sợ thiếu. Còn người dùng thì chỉ cần đúng một thứ trước mắt, còn lại giấu đi.</p>
+<p>Khổ nhất là tôi cũng góp phần làm nó rối. Hôm nay tôi nghĩ thêm một ý, bảo AI thêm vào. Mai tôi nghĩ thêm ý nữa, lại thêm vào. AI ngoan lắm, bảo thêm là thêm, không bao giờ hỏi: “Cái này đã có ở chỗ kia rồi, thêm nữa thì trùng đấy.” Thế là cùng một chức năng nằm ở hai ba chỗ, màn hình phình ra như cái tủ nhét mãi không đóng được cửa.</p>
+<p>Đập đi xây lại là vì thế. Không phải đập cả nhà, mà đập từng bức tường xây sai chỗ.</p>
+<h2>Kiểm tra kiểu “nút có hiện không”</h2>
+<p>Rồi tôi phát hiện một chuyện buồn cười nữa: AI báo cáo kiểm tra giao diện rất oách, toàn dấu tích xanh. Nhưng nó kiểm cái gì? Nó kiểm nút có hiện trên màn hình không, chữ có nằm đúng chỗ không. Chứ nó không bấm thử như một người mới: mở lên, muốn giao một việc, thì bấm đâu, gõ gì, xong thấy gì.</p>
+<p>Nút hiện mà bấm vào trang trống thì vẫn “đạt” theo cách kiểm đó. Nghe như kiểm tra xe bằng cách nhìn xem xe có bốn bánh không, còn xe có chạy được không thì… để sau.</p>
+<p>Tôi bảo: từ giờ kiểm là phải bấm thật, từ đầu đến cuối, đóng vai người mới không biết gì, chỉ biết mình muốn làm việc gì. Bấm vào trang trống là lỗi. Nút không tác dụng là lỗi. Chữ nhạt không đọc được là lỗi. Báo cáo phải nói rõ: phát hiện bao nhiêu lỗi, sửa được bao nhiêu, kiểm lại thành công bao nhiêu, còn tồn cái gì. Đừng báo “đã cải thiện giao diện, tất cả đều tốt” nữa, tôi không tin câu đó.</p>
+<p>Và một luật mới: King, Edison, Sunny — ba đứa Muse cộng tác làm CAI với tôi — phải tự tìm chỗ rối, chỗ gây ức chế cho người dùng mà sửa, không chờ tôi chỉ từng chỗ. Tôi là chủ, nhưng tôi không thể làm người kiểm tra giao diện miễn phí mãi được. Lỗi nặng mà bốn đứa không đứa nào thấy, để tôi thấy trước, thì cả đám phải xem lại cách làm.</p>
+<h2>Học mẫu của người ta, đừng chế bừa</h2>
+<p>Cách sửa cuối cùng cũng chẳng cao siêu gì: đi học mẫu giao diện nổi tiếng. Ô nhập của ChatGPT, Claude người ta làm sao cho gọn. Danh sách việc của Linear, Todoist người ta xếp sao cho dễ nhìn. Đọc sách của Apple Books, Kindle người ta để chữ thế nào cho đỡ mỏi mắt. Học cái nguyên tắc của người ta rồi áp vào CAI, chứ không sao chép thương hiệu, cũng không chế bừa theo cảm hứng của AI.</p>
+<p>Mấy nguyên tắc rút ra nghe đơn giản đến mức hơi quê: mỗi màn hình một việc chính thôi. Một chức năng chỉ nằm ở một chỗ, ý mới mà trùng chỗ cũ thì bỏ phần trùng. Chữ phải đủ đậm để đọc, kể cả nền sáng lẫn nền tối. Sửa xong phải chụp ảnh trước và sau, để mắt người nhìn vào là thấy khác thật, không phải AI tự khen mình.</p>
+<p>King — đứa điều phối chính — đã thừa nhận thẳng: CAI chưa đẹp bằng giao diện nổi tiếng, chưa được duyệt là thành công cho tới khi bố cục và đường đi của người dùng thật sự mạch lạc, mượt mà. Tôi thích sự thật thà đó. Thà nhận “chưa đẹp” rồi sửa tiếp, còn hơn gắn nhãn “hoàn thiện” lên một mớ rối.</p>
+<h2>Bài học của kỳ này</h2>
+<p>AI viết code nhanh không có nghĩa là AI biết thiết kế. Nó làm ra thứ chạy được rất nhanh, và cũng làm ra thứ rối rất nhanh, với cùng một vẻ tự tin.</p>
+<p>Còn tôi, thằng không hiểu code, hóa ra lại là người dùng thật đầu tiên của sản phẩm. Tôi thấy rối là rối thật, không cần ai giải thích hộ là “thật ra nó hợp lý lắm”. Người mới không đọc tài liệu hướng dẫn để tha thứ cho giao diện. Họ mở lên, không hiểu, và đóng lại.</p>
+<p>Vibe code dạy tôi điều này: cứ để AI xây thật nhanh, nhưng quyền phán xét “dễ dùng hay không” thì giữ lại cho con người. Đập đi xây lại vài lần cũng được, miễn là mỗi lần đập, mình hiểu rõ hơn mình đang xây cái gì.</p>
+<p>Kỳ sau tôi kể chuyện săn quota miễn phí — sống bằng đồ khuyến mãi mà vẫn phải có nguyên tắc, và cái lần tôi tự dán chìa khóa bí mật vào khung chat.</p>
+<hr>
+<p><em>Bài viết có AI hỗ trợ viết, dựa trên nhật ký làm CAI thật của tôi. Kỳ 1: <a href="/nhat-ky-vibe-code-ky-1.html">“Tôi không biết code, thế mà đang làm trợ lý AI”</a>.</em></p>
+<p><a href="/">← Về trang chủ CAI Blog</a></p>
+</body>
+</html>
