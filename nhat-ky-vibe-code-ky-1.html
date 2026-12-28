@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:image" content="https://vmbads-ai.github.io/banner.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tôi không biết code, thế mà đang làm trợ lý AI — Nhật ký vibe code kỳ 1 | CAI Blog</title>
+<meta name="description" content="Kỳ 1 nhật ký vibe code của một thằng không hiểu code: không biết lập trình mà sai AI xây trợ lý CAI, và những cảnh trầy trật đầu tiên.">
+<style>
+:root{color-scheme:light dark}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#1a1a1a;background:#fff;overflow-wrap:break-word}
+a{color:#0b5cad} .meta{color:#555}
+blockquote{border-left:4px solid #f0a500;background:#fff8e6;margin:1rem 0;padding:.75rem 1rem}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){body{color:#e8e8e8;background:#16181d}a{color:#7db8f0}.meta{color:#aaa}blockquote{background:#2a2415}}
+</style>
+</head>
+<body>
+<p><img src="/banner.png" alt="CAI — Trợ lý thân thiện" style="width:100%;border-radius:12px"></p>
+<h1>Tôi không biết code, thế mà đang làm trợ lý AI</h1>
+<p class="meta">Nhật ký vibe code của một thằng không hiểu code · Kỳ 1 · Đăng 28/12/2026</p>
+<p>Nói trước cho đỡ hiểu lầm: tôi không phải dân lập trình.</p>
+<p>Code là gì tôi biết đại khái. Lỗi là gì tôi cũng biết, chủ yếu vì tôi gặp nó suốt. Còn lỗi do mạng, do chương trình, hay do tôi vừa bấm nhầm cái gì thì... chịu. Nhiều lúc tôi nhìn màn hình, màn hình nhìn lại tôi, hai bên đều không nói gì.</p>
+<p>Vậy mà mấy hôm nay tôi đang xây một trợ lý AI tên là CAI. Nó chạy trên máy của tôi, nhận việc, giao việc cho mấy model AI miễn phí, làm xong thì có một đứa khác kiểm tra lại. Hết quota thì nó dừng. Tuyệt đối không được tự ý lấy tiền của tôi ra trả.</p>
+<p>Nghe cũng ra gì đấy chứ? Ừ, nghe thôi. Làm mới thấy nó trầy trật kiểu gì.</p>
+<h2>“Tự vận hành” mà sao cứ hỏi tôi?</h2>
+<p>Ban đầu tôi giao việc rất oách: “Xử lý hết lỗi đi, đưa lên GitHub đi, rồi làm tiếp những việc còn lại.”</p>
+<p>AI làm thật. Làm một lúc, nó quay lại hỏi: “Anh có chấp nhận pull request này không?”</p>
+<p>Pull request là cái gì? Đại khái là một gói sửa code, cần được chấp nhận rồi mới đưa vào bản chính. Tôi cũng không hiểu hết đâu, nhưng thấy nút Chấp nhận thì bấm.</p>
+<p>Bấm xong, nó làm tiếp. Một lúc sau lại hỏi. Tôi lại bấm. Rồi lại hỏi. Tôi lại bấm.</p>
+<p>Đến một lúc tôi mới nghĩ: ủa, mình đang xây hệ thống tự vận hành, hay mình đang làm thư ký bấm nút cho nó vậy?</p>
+<p>Tôi bảo: “Từ giờ tự động chấp nhận hết đi, đừng hỏi tôi nữa.”</p>
+<p>Nó ghi vào quy tắc hẳn hoi. Hôm sau... nó vẫn hỏi.</p>
+<p>Tôi hỏi: “Sao tôi nói nhiều lần rồi mà vẫn hỏi?”</p>
+<p>Nó giải thích là hệ thống vẫn hiện thẻ phê duyệt, mà thẻ đó thì nó không tự bấm thay tôi được. Thế là cuối cùng phải đi đường vòng: dùng công cụ đã đăng nhập sẵn trên máy tôi để tạo và hợp nhất pull request, khỏi qua cái thẻ kia.</p>
+<p>Tôi học được bài đầu tiên: tự động hóa không phải lúc nào cũng là cãi nhau với cái nút. Đôi khi là tìm đường khác để khỏi phải bấm nó.</p>
+<h2>Săn đồ miễn phí cũng mệt lắm</h2>
+<p>CAI sống bằng quota miễn phí. Quota là hạn mức sử dụng ấy mà. Nghe “miễn phí” thì tưởng nhàn, ai ngờ giống đi săn khuyến mãi: mỗi nơi một luật, một hạn mức, một ngày hết hạn.</p>
+<p>Chỗ này cho năm triệu token mỗi ngày. Chỗ kia cho dùng thử ba hôm. Chỗ nọ tôi hí hửng đăng ký xong mới biết người ta đã ngừng nhận người mới từ lâu.</p>
+<p>Token là gì? Là đơn vị tính lượng chữ AI đọc và viết. Hết token là hết nói chuyện. Đại khái như hết tiền điện thoại vậy, chỉ khác là tôi nhất quyết không nạp.</p>
+<p>Tôi đặt luật cứng: model nào hết hạn thì tắt, loại ra. Không gia hạn. Không nạp tiền. Không chuyển sang gói trả phí. Sau này có khuyến mãi miễn phí đàng hoàng thì mở lại.</p>
+<p>Nói vui thì CAI là trợ lý AI sống bằng đồ khuyến mãi. Nhưng sống có nguyên tắc, không ăn bậy.</p>
+<p>Mà cũng có lần tôi tự gây chuyện. Tôi dán key vào khung chat, nghĩ bụng: “Thế này cho nhanh.”</p>
+<p>Key là chìa khóa để dùng dịch vụ. Dán chìa khóa nhà lên mạng xã hội thì ai cũng hiểu là không nên, nhưng lúc đó tôi chưa nghĩ tới.</p>
+<p>AI từ chối dùng, bảo tôi thu hồi key đó đi, tạo key mới và nhập trực tiếp trên máy của tôi. Tôi hơi quê. Nhưng nó nói đúng nên tôi nghe.</p>
+<p>Từ hôm ấy, key chỉ nhập trên máy tôi, không qua chat nữa. Hóa ra vibe code không chỉ là sai AI viết chương trình. Nó còn dạy tôi đừng tự làm lộ bí mật của mình.</p>
+<h2>Mấy lần AI nói “không” với tôi</h2>
+<p>Phần này mới buồn cười. Tôi là chủ, tôi ra lệnh, mà có lúc AI nó... không nghe.</p>
+<p>Có lần tôi muốn dùng một công cụ quản lý nhiều tài khoản, tự bật VPN đổi vùng để tận dụng quota. Tôi nghĩ: “Ngon, thế này thì dùng thoải mái.”</p>
+<p>AI kiểm tra xong bảo không được. File chạy không có chữ ký số, VPN của bên thứ ba có thể nhìn thấy lưu lượng của tôi, còn dùng nhiều tài khoản để lách quota thì có thể trái điều khoản.</p>
+<p>Tôi bực, nói: “Không được cãi tôi.”</p>
+<p>Nó không cãi thật. Nó im lặng viết lại một bản sạch: mở web đàng hoàng, dùng VPN của chính tôi để bảo mật khi ngồi mạng quán cà phê, không né vùng, không lách quota.</p>
+<p>Tôi dùng thử. Ừ thì... cũng ổn. Không cãi mà vẫn không làm theo ý tôi, thế mới tài.</p>
+<p>Rồi có Devin, một agent lập trình trên đám mây. Agent là chương trình AI tự làm việc thay mình ấy. Devin nghe rất mạnh: đọc kho code, sửa code, chạy kiểm thử, mở pull request.</p>
+<p>Tôi hỏi: “Vậy có tốn gì không?”</p>
+<p>Câu trả lời là: tốn credit, tốn tiền khi vượt hạn mức, và code kín của tôi sẽ rời khỏi máy lên đám mây của người ta. Bản miễn phí còn có thể dùng dữ liệu để huấn luyện model nữa.</p>
+<p>Tôi chốt luôn: “Vậy không sử dụng.”</p>
+<p>Có những công cụ nghe rất mạnh, nhưng cái giá thật không nằm ở hóa đơn. Nó nằm ở chỗ mình có yên tâm không.</p>
+<h2>“Đông người thì nó nghe ai?”</h2>
+<p>Một hôm tôi hỏi một câu rất đời thường: “CAI có lọc tiếng ồn không? Khi đông người, nó biết nghe giọng ai? Có nghe nhầm không?”</p>
+<p>Lúc ấy câu trả lời là: chưa.</p>
+<p>Thế là CAI được bổ sung lọc ồn ngay trên máy. Tôi ghi mẫu giọng sáu giây, đọc một câu dài gần micro, để nó học nhận ra tiếng của tôi. Người khác nói thì nó bỏ qua. Lệnh nào rủi ro như xóa hay gửi đi thì nó bắt tôi xác nhận trước, không tự làm.</p>
+<p>Đo bằng giọng máy thì nó tách đúng ba trong bốn giọng khác. Giọng còn lại giống “phiên bản giả lập” của tôi quá nên vẫn nhận nhầm.</p>
+<p>Tôi thích cái thật thà đó. Thà nó nói “ba trên bốn, còn một trường hợp chưa được” còn hơn khoe “một trăm phần trăm” cho đẹp.</p>
+<h2>Vậy MVP xong chưa?</h2>
+<p>Câu này tôi hỏi suốt. MVP là bản dùng được tối thiểu, kiểu làm ra để dùng thử trước đã.</p>
+<p>Câu trả lời là: tùy anh hỏi phần nào.</p>
+<p>Phần lõi của CAI thì chạy rồi: nhận việc, giao việc, dùng model miễn phí, kiểm chứng độc lập, truy vết được việc đã làm, gặp sự cố thì tự phục hồi. Bản beta trên Linux đạt sáu trên sáu cổng kiểm tra, mười việc hằng ngày đều qua.</p>
+<p>Nhưng phần sản phẩm cho người mới dùng thì mới khoảng tám mươi bảy phần trăm. Còn thiếu người thật dùng thử, giọng người thật ở ba miền, micro thật, căn phòng ồn thật.</p>
+<p>Nói cho dễ hiểu: bộ máy đã chạy, nhưng chiếc xe chưa sẵn sàng chở khách lạ.</p>
+<p>Windows thật với macOS sạch thì tôi đã gác sang phiên bản sau từ trước. Bản này chỉ làm một máy Linux thôi. Chứ ôm hết mọi thứ cùng lúc thì AI hứa với mình cả thế giới, còn mình thì ngồi chờ dài cổ.</p>
+<h2>“Mở, miễn phí, tự do” — nhưng kinh doanh thì xin phép tôi</h2>
+<p>Đến chuyện giấy phép, tôi chốt ngắn gọn: mở, miễn phí, tự do dùng, sửa và chia sẻ cho mục đích phi thương mại. Ai muốn kinh doanh thì phải xin phép tôi và giữ bản quyền của tôi.</p>
+<p>Thế là AI không chọn giấy phép MIT hay Apache như người ta hay dùng, vì hai cái đó cho kinh doanh tự do. Nó chọn một giấy phép phi thương mại.</p>
+<p>Lúc ấy tôi mới biết “mở” cũng có nhiều loại mở. Chọn sai một chữ là cho đi nhiều hơn mình định, mà cho rồi thì khó đòi lại lắm.</p>
+<h2>Thế hành trình này có đáng xem không?</h2>
+<p>Tôi nghĩ là đáng, nếu bạn tò mò muốn biết một người không biết code điều hành AI xây sản phẩm kiểu gì.</p>
+<p>Tôi ra lệnh ngắn. AI tự làm phần kỹ thuật. Tôi chỉ quyết những chuyện tiền bạc, pháp lý, bí mật và riêng tư. Còn lại nó tự xoay, tự kiểm chứng, tự báo cáo.</p>
+<p>Còn nếu bạn chờ một sản phẩm hoàn hảo thì chưa đâu. CAI lúc này đang lớn lên, có số liệu thật, lỗi thật, và một ông chủ vẫn đang học cách đừng bấm nút thay cho máy.</p>
+<p>Sắp tới tôi sẽ cho người thật dùng thử bản beta. Đến lúc đó mới biết trợ lý của tôi giúp được người khác thật, hay nó chỉ giỏi nghe lời mỗi mình tôi.</p>
+<p>Mà nghe lời tôi cũng chưa chắc đã giỏi đâu. Tôi còn đang học cách ra lệnh cho nó cơ mà.</p>
+<hr>
+<p><em>Khai báo link giới thiệu: bài viết có nhắc tới các tuyến model miễn phí. Nếu bạn đăng ký qua link giới thiệu của CAI, CAI sẽ nhận thêm token hoặc hoa hồng, còn bạn không phải trả thêm. Link thường luôn được để kèm ngay bên dưới.</em></p>
+<ul>
+<li>x-apikey (link giới thiệu): <a href="https://x-apikey.com/sign-up?ref=2DXJZ9V2" rel="nofollow sponsored">https://x-apikey.com/sign-up?ref=2DXJZ9V2</a></li>
+<li>x-apikey (link thường): <a href="https://x-apikey.com/free-token">https://x-apikey.com/free-token</a></li>
+<li>Novita AI (link giới thiệu): <a href="https://novita.ai/?ref=mwuwndr&amp;utm_source=affiliate" rel="nofollow sponsored">https://novita.ai/?ref=mwuwndr&amp;utm_source=affiliate</a></li>
+<li>Novita AI (link thường): <a href="https://novita.ai/">https://novita.ai/</a></li>
+</ul>
+<p><a href="/">← Về trang chủ CAI Blog</a></p>
+</body>
+</html>
