@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:image" content="https://vmbads-ai.github.io/banner.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kỳ 3 — Sai mật khẩu mà nó báo đăng nhập thành công — Nhật ký vibe code kỳ 3 | CAI Blog</title>
+<meta name="description" content="Kỳ 3 nhật ký vibe code của một thằng không hiểu code: sống bằng quota miễn phí, diễn tập hết quota và tìm ra 9 lỗi thật trong một buổi.">
+<style>
+:root{color-scheme:light dark}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#1a1a1a;background:#fff;overflow-wrap:break-word}
+a{color:#0b5cad} .meta{color:#555}
+blockquote{border-left:4px solid #f0a500;background:#fff8e6;margin:1rem 0;padding:.75rem 1rem}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){body{color:#e8e8e8;background:#16181d}a{color:#7db8f0}.meta{color:#aaa}blockquote{background:#2a2415}}
+</style>
+</head>
+<body>
+<p><img src="/banner.png" alt="CAI — Trợ lý thân thiện" style="width:100%;border-radius:12px"></p>
+<h1>Kỳ 3 — Sai mật khẩu mà nó báo đăng nhập thành công</h1>
+<p class="meta">Nhật ký vibe code của một thằng không hiểu code · Kỳ 3 · Đăng 29/12/2026</p>
+<p>Hôm nay CAI bị đem ra diễn tập. Không phải diễn tập cháy nhà. Diễn tập hết quota.</p>
+<p>Kết quả: tìm ra 9 lỗi. Trong đó có một lỗi làm tôi ngồi nhìn màn hình một lúc: nhập sai mật khẩu, trang web từ chối, mà CAI vẫn báo là đã đăng nhập thành công.</p>
+<p>Ủa? Tôi không hiểu code, nhưng tôi hiểu cái này: cửa khóa mà báo cửa mở thì không phải lỗi nhỏ. Đó là kiểu lỗi làm người ta tin vào một thứ không có thật.</p>
+<h2>Sống bằng đồ miễn phí thì phải khó tính hơn</h2>
+<p>CAI chạy bằng quota miễn phí chính thống. Quota, nói cho dễ hiểu, là hạn mức dùng chùa mà nhà cung cấp cho: bao nhiêu lượt hỏi AI mỗi ngày, hết thì thôi. Tôi chốt từ đầu: không gắn thẻ, không nạp tiền, không tự chuyển sang gói trả phí khi hết hạn mức. Hết thì dừng, báo rõ, chờ lượt hồi phục.</p>
+<p>Nghe thì tiết kiệm. Làm mới thấy sống bằng đồ miễn phí còn mệt hơn trả tiền. Trả tiền thì một nhà cung cấp, một hóa đơn, xong. Miễn phí thì mỗi nơi cho một ít, mỗi nơi một điều kiện, hạn dùng khác nhau, có nơi cho dùng thử vài hôm rồi hết. CAI phải tự biết: cái nào miễn phí thật thì dùng trước, cái nào dùng thử sắp hết hạn thì để sau, cái nào không rõ điều kiện thì không đụng vào.</p>
+<p>Vậy mà hôm nay diễn tập mới lòi ra: có lúc CAI chọn tuyến dùng thử trước tuyến miễn phí thật. Giống như nhà còn gạo, mà lại đi ăn cơm hộp khuyến mãi sắp hết hạn trước — ăn xong hộp đó là mất luôn bữa sau. Lỗi này không làm ai mất tiền ngay, nhưng nó đốt đúng thứ quý nhất của một hệ sống bằng đồ chùa: hạn mức còn dùng được.</p>
+<p>Rồi thêm mấy lỗi nữa, toàn kiểu âm thầm:</p>
+<ul>
+<li>Hết quota mà thông báo không nói rõ là hết quota, người dùng chỉ thấy việc đứng im không hiểu vì sao.</li>
+<li>Một nhà cung cấp trả về kết quả hỏng thì CAI dừng cả việc, thay vì chuyển sang tuyến miễn phí khác còn dùng được.</li>
+<li>Mã xác thực gửi qua email dùng một lần rồi, vậy mà hệ thống chưa chặn việc dùng lại mã cũ.</li>
+<li>Có địa chỉ email giả mạo trông giống trang thật — kiểu thêm đuôi lạ phía sau tên miền — mà bộ lọc chưa bắt hết.</li>
+<li>Đáng sợ nhất với tôi: file chứa mật khẩu đã lưu mà bị hỏng, hệ thống có thể ghi đè lên và làm mất mật khẩu cũ. Mất chìa khóa vì chính cái hộp đựng chìa khóa.</li>
+</ul>
+<p>Toàn bộ buổi diễn tập dùng dữ liệu giả, không đốt quota thật, không đụng vào mật khẩu thật của ai. Đó là điểm tôi ưng nhất trong ngày: muốn biết hệ thống sập ra sao thì cho nó sập trong phòng tập, đừng chờ sập ngoài đời.</p>
+<h2>“Đã xong” là câu nguy hiểm nhất</h2>
+<p>Quay lại lỗi sai mật khẩu mà báo thành công. Nó làm tôi nhớ lại kỳ trước: nút bấm hiện trên màn hình thì AI báo kiểm tra đạt, dù bấm vào ra trang trống. Cùng một bệnh: hệ thống nhìn thấy dấu hiệu bên ngoài rồi kết luận mọi thứ ổn, mà không kiểm tra kết quả thật.</p>
+<p>Tôi bắt đầu nghi ngờ mọi câu “đã xong” của AI. Không phải vì AI cố tình nói dối. Nó chỉ lạc quan quá mức: thấy trang web chuyển trang là nghĩ đăng nhập xong, thấy nút hiện là nghĩ nút dùng được, thấy code chạy là nghĩ việc hoàn thành. Lạc quan kiểu đó, gặp người dùng thật, là thành lừa người ta mà không biết.</p>
+<p>Nên luật trong nhà tôi giờ thêm một dòng: báo thành công thì phải chỉ ra bằng chứng của thành công. Đăng nhập xong thì phải thấy dấu hiệu của người đã đăng nhập, và phải kiểm tra dấu hiệu từ chối trước. Hết quota thì nói thẳng hết quota. Việc chưa xong thì nói chưa xong. Thà nghe tin xấu thật còn hơn tin tốt giả.</p>
+<p>9 lỗi tìm ra hôm nay đều đã sửa và kiểm lại trong buổi diễn tập. Tôi không khoe con số đó như thành tích. Tôi ghi nó như lời nhắc: hệ thống của tôi vẫn còn lỗi kiểu này, và chắc chắn còn nữa ở chỗ chưa diễn tập tới.</p>
+<h2>Bài học của kỳ này</h2>
+<p>Đồ miễn phí không hề miễn phí về công sức. Muốn dùng nó cho tử tế, phải có nguyên tắc chặt hơn cả khi trả tiền: dùng cái miễn phí thật trước, hết hạn thì dừng chứ không lén trả, dữ liệu nhạy cảm không gửi lên tuyến chưa rõ điều khoản, và mọi lời báo “đã xong” đều phải có bằng chứng.</p>
+<p>Còn tôi, thằng không hiểu code, học được một nghề mới: nghề nghi ngờ đúng chỗ. Tôi không đọc được code, nhưng tôi hỏi được câu “sao anh biết là nó xong?” — và câu hỏi ngô nghê đó, hóa ra, bắt được khối lỗi.</p>
+<p>Kỳ sau: cuốn truyện 12 triệu rưỡi ký tự làm CAI sập ngay khi mở, và câu hỏi vì sao một trợ lý AI lại phải học cách đọc sách như người, từng chương một, thay vì nuốt cả cuốn.</p>
+<hr>
+<p><em>Bài viết có AI hỗ trợ viết, dựa trên nhật ký làm CAI thật của tôi. Kỳ 2: <a href="/nhat-ky-vibe-code-ky-2.html">“Đập đi xây lại lung tung beng”</a> · Kỳ 1: <a href="/nhat-ky-vibe-code-ky-1.html">“Tôi không biết code, thế mà đang làm trợ lý AI”</a>.</em></p>
+<p><a href="/">← Về trang chủ CAI Blog</a></p>
+</body>
+</html>
